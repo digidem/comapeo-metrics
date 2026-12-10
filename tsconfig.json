@@ -1,5 +1,6 @@
+// Configuration used for monorepo tooling. Each package/app should have their own configuration defined.
 {
-	"extends": ["@tsconfig/node18/tsconfig.json"],
+	"extends": ["./tsconfig.base.json"],
 	"compilerOptions": {
 		"allowJs": true,
 		"checkJs": true,
@@ -11,14 +12,16 @@
 		"moduleDetection": "force",
 		"noEmit": true,
 		"noFallthroughCasesInSwitch": true,
+		"noImplicitAny": true,
 		"noImplicitOverride": true,
 		"noPropertyAccessFromIndexSignature": true,
 		"noUncheckedIndexedAccess": true,
 		"noUncheckedSideEffectImports": true,
+		"resolveJsonModule": true,
 		"skipLibCheck": true,
 		"strict": true,
 		"verbatimModuleSyntax": true
 	},
 	"include": ["**/*"],
-	"exclude": ["node_modules", "dist"]
+	"exclude": ["node_modules", "apps", "packages"]
 }
